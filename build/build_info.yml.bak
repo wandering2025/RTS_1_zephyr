@@ -1,0 +1,5 @@
+west:
+  command: /home/vboxuser/zephyrproject/.venv/bin/west build -p always -b esp32_devkitc/esp32/procpu
+    /home/vboxuser/zephyrproject/apps/chatterbox_app/chatterbox -- sysbuild apps /chatterbox_app/chatterbox
+  topdir: /home/vboxuser/zephyrproject
+  version: 1.5.0

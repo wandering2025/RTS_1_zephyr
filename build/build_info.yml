@@ -1,0 +1,58 @@
+cmake:
+  application:
+    configuration-dir: '/home/vboxuser/zephyrproject/apps/chatterbox_app/chatterbox'
+    source-dir: '/home/vboxuser/zephyrproject/apps/chatterbox_app/chatterbox'
+  board:
+    name: 'esp32_devkitc'
+    path:
+     - '/home/vboxuser/zephyrproject/zephyr/boards/espressif/esp32_devkitc'
+    qualifiers: 'esp32/procpu'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/vboxuser/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/vboxuser/zephyrproject/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu.dts'
+    include-dirs:
+     - '/home/vboxuser/zephyrproject/modules/hal/ambiq/dts'
+     - '/home/vboxuser/zephyrproject/modules/hal/atmel/include'
+     - '/home/vboxuser/zephyrproject/modules/hal/bouffalolab/include'
+     - '/home/vboxuser/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/home/vboxuser/zephyrproject/modules/hal/gigadevice/include'
+     - '/home/vboxuser/zephyrproject/modules/hal/microchip/include'
+     - '/home/vboxuser/zephyrproject/modules/hal/microchip/dts'
+     - '/home/vboxuser/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/vboxuser/zephyrproject/modules/hal/nxp/dts'
+     - '/home/vboxuser/zephyrproject/modules/hal/stm32/dts'
+     - '/home/vboxuser/zephyrproject/modules/hal/ti/dts'
+     - '/home/vboxuser/zephyrproject/zephyr/include'
+     - '/home/vboxuser/zephyrproject/zephyr/include/zephyr'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/common'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/vendor'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/rx'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/x86'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/xtensa'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/sparc'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/riscv'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/posix'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/arm64'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/arm'
+     - '/home/vboxuser/zephyrproject/zephyr/dts/arc'
+     - '/home/vboxuser/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/vboxuser/zephyrproject/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu_defconfig'
+     - '/home/vboxuser/zephyrproject/apps/chatterbox_app/chatterbox/prj.conf'
+    user-files:
+     - '/home/vboxuser/zephyrproject/apps/chatterbox_app/chatterbox/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/vboxuser/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.3.0-rc1'
+    zephyr-base: '/home/vboxuser/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/vboxuser/zephyrproject/.venv/bin/west build -p always -b esp32_devkitc/esp32/procpu /home/vboxuser/zephyrproject/apps/chatterbox_app/chatterbox -- sysbuild apps /chatterbox_app/chatterbox'
+  topdir: '/home/vboxuser/zephyrproject'
+  version: '1.5.0'
